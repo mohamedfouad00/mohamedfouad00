@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Mohamed%20Fouad&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=BI%20%26%20Analytics%20Engineer%20%7C%20Power%20BI%20%C2%B7%20SQL%20%C2%B7%20Python%20%C2%B7%20Dimensional%20Modeling&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Mohamed Fouad Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Mohamed%20Fouad&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=BI%20%26%20Analytics%20Engineer%20%7C%20Power%20BI%20%C2%B7%20dbt%20%C2%B7%20Airflow%20%C2%B7%20SQL%20%C2%B7%20Python&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Mohamed Fouad Header Banner" />
 </div>
 
 <div align="center">
@@ -19,14 +19,14 @@
 
 ## About Me
 
-Results-driven **BI & Analytics Engineer** with a **B.Sc. in Business Information Systems (GPA 3.85 / 4.0)** based in **Cairo, Egypt**, specializing in end-to-end analytics solutions — from automated Python & SQL pipelines to Kimball Star Schema semantic models, DAX Time Intelligence, and executive-ready Power BI & Excel dashboards. Currently deepening my focus on **Analytics Engineering** (`dbt`, Snowflake, cloud data warehousing) to build scalable, self-service decision platforms.
+Results-driven **BI & Analytics Engineer** based in **Cairo, Egypt** with a **B.Sc. in Business Information Systems (GPA 3.85 / 4.0, Excellent with Honors)** and hands-on experience transforming raw business data into scalable analytical assets using **Python, Advanced SQL, dbt, Apache Airflow, Docker, and Power BI (DAX, Semantic Modeling)**. Proven track record architecting **Medallion data warehouses (Bronze, Silver, Gold)** in PostgreSQL, orchestrating containerized ELT pipelines, and delivering executive self-serve BI across relational databases (**PostgreSQL, SQL Server**) and modern cloud platforms (**Snowflake, Databricks, Microsoft Fabric**).
 
 | Impact Highlight | Result |
 | :--- | :--- |
-| **End-to-End BI Portfolio** | **9** complete analytics repositories spanning Real Estate, Mobility, EV, Retail, Marketing & Sports |
-| **Pipeline Automation** | Reduced manual preprocessing time by **45%** via automated Python data-cleaning workflows |
-| **Reporting Velocity** | Improved stakeholder report turnaround by **30%** and replaced manual spreadsheets with live Power BI suites |
-| **Statistical Benchmarking** | Identified operational outliers **2× faster** across **50+ engineers** in 3 regions using z-scores & percentiles |
+| **Medallion Data Warehousing** | Architected Bronze/Silver/Gold PostgreSQL warehouse at **Realme**, cutting manual processing time by **~70%** |
+| **Executive BI Turnaround** | Built centralized Power BI Star Schema semantic models over Gold marts, slashing reporting from **3 days to <2 hours** |
+| **Automated Anomaly Detection** | Implemented Python statistical benchmarking (Z-scores & percentiles) at **Julfar**, spotting outliers **3× faster** |
+| **End-to-End Analytics Portfolio** | **9** complete BI & analytics repositories spanning Real Estate, Mobility, EV, Retail, Marketing & Sports |
 
 ---
 
@@ -50,17 +50,21 @@ Every project below combines **Python EDA & cleaning**, **SQL Server / dimension
 
 ## Professional Experience
 
-### Data Scientist Intern · **Syntecxhub** *(Remote)*
-*Apr 2026 – Present*
-- Built automated Python data-cleaning & transformation pipelines, reducing manual preprocessing effort by **45%**.
-- Conducted EDA across **10+ datasets** (`Pandas`, `NumPy`, `Statsmodels`, `Scikit-learn`) and delivered **5+ executive insight reports**.
-- Designed interactive KPI dashboards tracking **8+ core metrics**, improving stakeholder report turnaround by **30%**.
+### Data Analyst | Analytics Engineer · **Realme** *(Egypt)*
+*May 2026 – Present*
+- Architected a **Medallion Architecture (Bronze, Silver, Gold)** in a PostgreSQL Data Warehouse, structuring raw commercial feeds into curated marts and reducing manual processing time by **~70%**.
+- Engineered modular transformation layers using **dbt** and **Python** with incremental models and automated data quality tests, enforcing schema consistency and auditable reporting.
+- Orchestrated and containerized end-to-end ELT workflows using **Apache Airflow (DAGs)** and **Docker**, automating dependency management, scheduling, and failure monitoring.
+- Built centralized **Power BI semantic models (Star Schema, DAX)** and executive dashboards over the Gold layer, cutting report turnaround from **3 days to under 2 hours**.
+- Delivered time-series analyses across **20+ mobile SKUs**, multi-tier sales segmentation, and automated price-tracking & device activation pipelines optimizing inventory, incentives, and regional pricing.
 
-### Performance Analyst · **Julfar Consultancy Services (UAE) — Egypt Back Office**
+### Data Analyst · **Julfar Consultancy Services (UAE) — Egypt Back Office**
 *Dec 2025 – Apr 2026*
-- Extracted, modeled, and transformed **SAP** operational data for **50+ engineers across 3 regions** using Python and SQL.
-- Architected a **12-metric KPI framework** and interactive Power BI & Excel dashboards replacing **4 manual spreadsheet reports**.
-- Applied statistical benchmarking (z-scores & percentile rankings), spotting outliers **2× faster** and informing resource reallocation across **3 project teams**.
+- Developed automated **Python ETL** pipelines to extract, clean, and model engineering performance data from **SAP ERP** across **3 regional operating hubs**.
+- Designed standardized KPI frameworks tracking engineer utilization, SLA compliance, and project velocity for quarterly staffing evaluations.
+- Deployed interactive **Power BI** dashboards eliminating legacy manual spreadsheet reporting with real-time workforce visibility.
+- Implemented statistical benchmarking and anomaly detection models (**Z-scores, percentiles**) in Python, detecting productivity outliers and data discrepancies **3× faster**.
+- Authored monthly executive intelligence briefs optimizing resource allocation across project teams.
 
 ---
 
@@ -68,34 +72,33 @@ Every project below combines **Python EDA & cleaning**, **SQL Server / dimension
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages & Data Science** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=sqlite&logoColor=white) `Pandas` `NumPy` `Scikit-learn` `Statsmodels` `Matplotlib` `Seaborn` |
-| **BI & Semantic Modeling** | ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) `DAX` `Tabular Editor` `Star Schema` `OLS / RLS` `Power Query` |
-| **Databases & Warehouses** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white) `T-SQL` `Window Functions` `ETL` |
-| **Web Scraping & Workflow** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37726?style=for-the-badge&logo=jupyter&logoColor=white) ![SAP](https://img.shields.io/badge/SAP-0FAADC?style=for-the-badge&logo=sap&logoColor=white) `Beautiful Soup` `Selenium` `Scrapy` |
+| **BI & Semantic Modeling** | ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) `DAX` `Calculation Groups` `Tabular Editor` `Dynamic RLS/OLS` |
+| **Data Engineering & Orchestration** | ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white) ![Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) `SSIS` `Medallion (Bronze/Silver/Gold)` `Star Schema` `SCDs` |
+| **Databases & Cloud Platforms** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white) `Delta Lake` `Microsoft Fabric` `Azure` `AWS` |
+| **Languages & DevOps** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) `Pandas` `NumPy` `Bash / Ubuntu` |
 
 ---
 
 ## Education & Certifications
 
-**B.Sc. in Business Information Systems** — *Helwan University (2020 – 2024)* · **GPA: 3.85 / 4.0 (Excellent)**
+**B.Sc. in Business Information Systems** — *Helwan University (2020 – 2024)* · **GPA: 3.85 / 4.0 (Excellent with Honors)**
 
-| Credential | Issuing Organization |
-| :--- | :--- |
-| **Certified Data Analyst** | DataCamp *(Mar 2026)* |
-| **Certified Advanced SQL** | HackerRank *(Apr 2026)* |
-| **Data Engineering with Snowflake & Foundations** | Snowflake · IBM |
-| **Data Science Program** | ALX Africa *(Aug 2024)* |
-| **Data Analyst Specialist Track** | DEPI — Ministry of Communications & IT *(Oct 2024)* |
-| **BI Development & Data Analysis** | ITI Students Program · FWD Udacity |
+| Credential | Issuing Organization | Date |
+| :--- | :--- | :---: |
+| **IBM Data Engineering Professional Certificate** | IBM | Nov 2026 |
+| **Data Science Training Program** | Syntecxhub | Apr 2026 |
+| **Certified Data Analyst** | DataCamp | Mar 2026 |
+| **Data Analyst Specialist Track** | DEPI — Ministry of Communications & IT | Oct 2024 |
+| **Data Science Program** | ALX Africa | Aug 2024 |
 
 ---
 
 ## Current Focus & Collaboration
 
-I'm actively building in **Analytics Engineering** (`dbt`, Snowflake, cloud data modeling) and open to collaborating on:
-- End-to-end **Business Intelligence & Semantic Modeling** projects
-- **SQL Data Warehousing, ETL & Analytics Engineering** pipelines
-- **Executive Data Storytelling** & KPI decision systems
+I'm actively building production **BI & Analytics Engineering** systems and open to collaborating on:
+- **Medallion Data Warehousing** & automated **dbt + Apache Airflow + Docker** ELT pipelines
+- **Power BI Semantic Modeling** (Star Schema, Calculation Groups, Tabular Editor, RLS/OLS)
+- **Cloud Analytics Platforms** (`Snowflake`, `Databricks`, `Microsoft Fabric`)
 
 ---
 
@@ -104,7 +107,7 @@ I'm actively building in **Analytics Engineering** (`dbt`, Snowflake, cloud data
   <a href="mailto:m.fouad.business002@gmail.com"><strong>m.fouad.business002@gmail.com</strong></a> ·
   <a href="https://github.com/mohamedfouad00/mohamedfouad00/blob/main/Mohamed-Fouad-CV.pdf"><strong>Download CV</strong></a>
   <br /><br />
-  <em>"Transforming raw data into structured models, clear narratives, and measurable business decisions."</em>
+  <em>"Eliminating manual workflows and delivering reliable, self-serve BI."</em>
 </div>
 
 <div align="center">
