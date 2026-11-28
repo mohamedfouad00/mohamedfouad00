@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Mohamed%20Fouad&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Data%20Analyst%20%7C%20Analytics%20Engineering%20%7C%20BI%20%26%20Dimensional%20Modeling&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Mohamed Fouad Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Mohamed%20Fouad&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=BI%20%26%20Analytics%20Engineer%20%7C%20Power%20BI%20%C2%B7%20SQL%20%C2%B7%20Python%20%C2%B7%20Dimensional%20Modeling&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Mohamed Fouad Header Banner" />
 </div>
 
 <div align="center">
@@ -9,8 +9,8 @@
   <a href="mailto:m.fouad.business002@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://drive.google.com/file/d/1zWMnRbGgxgp0fekfSFP2rVBiVd0VOJq0/view?usp=sharing" target="_blank">
-    <img src="https://img.shields.io/badge/Resume%20%2F%20CV-1F2937?style=for-the-badge&logo=googledrive&logoColor=white" alt="View CV" />
+  <a href="https://github.com/mohamedfouad00/mohamedfouad00/blob/main/Mohamed-Fouad-CV.pdf" target="_blank">
+    <img src="https://img.shields.io/badge/Resume%20%2F%20CV-1F2937?style=for-the-badge&logo=readthedocs&logoColor=white" alt="View CV" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=mohamedfouad00&label=Profile%20Views&color=2C5364&style=for-the-badge" alt="Profile Views" />
 </div>
@@ -19,7 +19,7 @@
 
 ## About Me
 
-Results-driven **Data Analyst** with a **B.Sc. in Business Information Systems (GPA 3.85 / 4.0)** based in **Cairo, Egypt**, specializing in end-to-end analytics solutions — from automated Python & SQL pipelines to Kimball Star Schema semantic models, DAX Time Intelligence, and executive-ready Power BI & Excel dashboards. Currently deepening my focus on **Analytics Engineering** (`dbt`, Snowflake, cloud data warehousing) to build scalable, self-service decision platforms.
+Results-driven **BI & Analytics Engineer** with a **B.Sc. in Business Information Systems (GPA 3.85 / 4.0)** based in **Cairo, Egypt**, specializing in end-to-end analytics solutions — from automated Python & SQL pipelines to Kimball Star Schema semantic models, DAX Time Intelligence, and executive-ready Power BI & Excel dashboards. Currently deepening my focus on **Analytics Engineering** (`dbt`, Snowflake, cloud data warehousing) to build scalable, self-service decision platforms.
 
 | Impact Highlight | Result |
 | :--- | :--- |
@@ -102,7 +102,7 @@ I'm actively building in **Analytics Engineering** (`dbt`, Snowflake, cloud data
 <div align="center">
   <a href="https://linkedin.com/in/mohamed-fouad-88608424b"><strong>LinkedIn</strong></a> ·
   <a href="mailto:m.fouad.business002@gmail.com"><strong>m.fouad.business002@gmail.com</strong></a> ·
-  <a href="https://drive.google.com/file/d/1zWMnRbGgxgp0fekfSFP2rVBiVd0VOJq0/view?usp=sharing"><strong>Download CV</strong></a>
+  <a href="https://github.com/mohamedfouad00/mohamedfouad00/blob/main/Mohamed-Fouad-CV.pdf"><strong>Download CV</strong></a>
   <br /><br />
   <em>"Transforming raw data into structured models, clear narratives, and measurable business decisions."</em>
 </div>
